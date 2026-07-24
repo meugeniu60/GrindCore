@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">GrindCore</string>
+    <string name="accessibility_service_description">Keeps the active GrindCore practice session visible when focus blocking is enabled.</string>
+</resources>

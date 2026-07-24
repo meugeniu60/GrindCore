@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neon_green">#FF2CFF9B</color>
+    <color name="neon_blue">#FF2ED3FF</color>
+    <color name="neon_pink">#FFFF3DF2</color>
+    <color name="panel_black">#FF0C0E13</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
